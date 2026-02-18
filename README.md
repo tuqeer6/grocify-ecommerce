@@ -52,7 +52,11 @@ src/
 
 
 
-![alt text](image-3.png)
+## 📸 Project Preview
+
+<p align="center">
+  <img src="./screenshots/image-3.png" width="900"/>
+</p>
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
